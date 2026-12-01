@@ -1,0 +1,55 @@
+# Agent Skills
+
+Repositorio privado y fuente única de verdad para mis **skills personalizadas de agentes de IA** (Antigravity, Claude Code, Codex, etc.).
+
+Todas las carpetas de agentes locales apuntan a `skills/` mediante *directory junctions* generados por `sync-links.ps1`, evitando copias duplicadas o desfasadas al cambiar entre agentes.
+
+---
+
+## Catálogo de skills (`skills/`)
+
+| Skill | Carpeta | Qué hace | Extras incluidos |
+| :--- | :--- | :--- | :--- |
+| **Local Doc Tools** | `skills/local-doc-tools/` | Automatiza el procesamiento documental local con las herramientas en `C:\Tools` (`py -3.14`): transcripción/análisis de PDFs con imágenes a Markdown sin resumir, conversión Office/PDF a Markdown con censura de privacidad, fusión de PDFs y renombrado inteligente de lotes académicos. | — |
+| **Orchestration** | `skills/orchestration/` | Orquesta agentes trabajadores separados con **Orca** (`orca-cli`): DAGs de tareas, delegación entre distintos agentes (ej. Codex desde Claude), workspaces/worktrees aislados, supervisión y control de terminales. | — |
+| **Packet Tracer** | `skills/packet-tracer/` | Guía operativa para el servidor MCP **`packet-tracer`** (`pt_*`, 96 herramientas): diseño, despliegue en vivo, configuración IOS (ACL, NAT, VLAN, HSRP, BGP, QoS, EtherChannel, voz CME, Wi-Fi), lectura/verificación de topologías y Script Engine JS en Cisco Packet Tracer. | `reference/tools.md`, `reference/script-engine-api.md`, `reference/rough-edges.md` |
+| **Revisión Académica 10** | `skills/revision-academica-10/` | Auditoría académica imparcial e iterativa para trabajos, informes, talleres y casos de estudio universitarios. Evalúa alineación con la consigna, consistencia técnica y formato editorial sobre 10, corrigiendo en bucle hasta alcanzar 10/10 verificado en disco. | `references/actores.md`, `references/rubrica.md` |
+| **UTMACH** | `skills/utmach/` | Guía de agente para el servidor MCP **`utmach-mcp`** (EVEA Moodle + SIUTMACH, solo lectura): consultas de cursos, tareas, calificaciones oficiales (70% proceso / 30% examen), materiales, horarios, asistencias y avance de malla en la Universidad Técnica de Machala. | — |
+
+---
+
+## Estructura del repositorio
+
+```text
+agent-skills/
+├── skills/                  # Skills activas (se sincronizan con todos los agentes)
+│   ├── local-doc-tools/
+│   ├── orchestration/
+│   ├── packet-tracer/
+│   ├── revision-academica-10/
+│   └── utmach/
+├── drafts/                  # Bases o skills en experimentación (no se enlazan todavía)
+├── sync-links.ps1           # Script de sincronización hacia .agents/skills y .claude/skills
+└── README.md
+```
+
+---
+
+## Uso y sincronización
+
+### Enlazar skills en este equipo (o en uno nuevo)
+Ejecuta desde PowerShell dentro del repositorio (no requiere permisos de administrador porque usa *directory junctions*):
+
+```powershell
+.\sync-links.ps1
+```
+
+Por defecto enlaza todas las carpetas de `skills/` en:
+* `%USERPROFILE%\.agents\skills`
+* `%USERPROFILE%\.claude\skills`
+
+*(No toca ni borra carpetas administradas por otros clientes, como `.claude\skills\synced`.)*
+
+### Flujo recomendado para modificar o crear una skill
+1. **Ajuste rápido a una skill existente:** edita directamente en `skills/<nombre>/SKILL.md` (el cambio se refleja al instante en todos tus agentes) y haz `git commit && git push`.
+2. **Experimentar sobre una base sin romper la activa:** crea una rama o copia la base a `drafts/<nombre>/`; cuando esté lista, muévela a `skills/` y corre `.\sync-links.ps1`.
