@@ -13,6 +13,7 @@ Todas las carpetas de agentes locales apuntan a `skills/` mediante *directory ju
 | **Local Doc Tools** | `skills/local-doc-tools/` | Automatiza el procesamiento documental local con las herramientas en `C:\Tools` (`py -3.14`): transcripción/análisis de PDFs con imágenes a Markdown sin resumir, conversión Office/PDF a Markdown con censura de privacidad, fusión de PDFs y renombrado inteligente de lotes académicos. | — |
 | **Orchestration** | `skills/orchestration/` | Orquesta agentes trabajadores separados con **Orca** (`orca-cli`): DAGs de tareas, delegación entre distintos agentes (ej. Codex desde Claude), workspaces/worktrees aislados, supervisión y control de terminales. | — |
 | **Packet Tracer** | `skills/packet-tracer/` | Guía operativa para el servidor MCP **`packet-tracer`** (`pt_*`, 96 herramientas): diseño, despliegue en vivo, configuración IOS (ACL, NAT, VLAN, HSRP, BGP, QoS, EtherChannel, voz CME, Wi-Fi), lectura/verificación de topologías y Script Engine JS en Cisco Packet Tracer. | `reference/tools.md`, `reference/script-engine-api.md`, `reference/rough-edges.md` |
+| **Repo README Standard** | `skills/repo-readme-standard/` | Estándar oficial de `@tcuenca1` para redactar y normalizar `README.md`, `LICENSE` y metadatos (About/topics) en GitHub: badges uniformes, cero placeholders de capturas, preferencia por SVG/tablas sobre Mermaid y bloque estándar de autoría/licencia. | `references/template.md` |
 | **Revisión Académica 10** | `skills/revision-academica-10/` | Auditoría académica imparcial e iterativa para trabajos, informes, talleres y casos de estudio universitarios. Evalúa alineación con la consigna, consistencia técnica y formato editorial sobre 10, corrigiendo en bucle hasta alcanzar 10/10 verificado en disco. | `references/actores.md`, `references/rubrica.md` |
 | **UTMACH** | `skills/utmach/` | Guía de agente para el servidor MCP **`utmach-mcp`** (EVEA Moodle + SIUTMACH, solo lectura): consultas de cursos, tareas, calificaciones oficiales (70% proceso / 30% examen), materiales, horarios, asistencias y avance de malla en la Universidad Técnica de Machala. | — |
 
@@ -22,14 +23,17 @@ Todas las carpetas de agentes locales apuntan a `skills/` mediante *directory ju
 
 ```text
 agent-skills/
+├── global/
+│   └── AGENTS.md            # Instrucciones globales (enlazadas a CLAUDE.md, GEMINI.md y AGENTS.md)
 ├── skills/                  # Skills activas (se sincronizan con todos los agentes)
 │   ├── local-doc-tools/
 │   ├── orchestration/
 │   ├── packet-tracer/
+│   ├── repo-readme-standard/
 │   ├── revision-academica-10/
 │   └── utmach/
 ├── drafts/                  # Bases o skills en experimentación (no se enlazan todavía)
-├── sync-links.ps1           # Script de sincronización hacia .agents/skills y .claude/skills
+├── sync-links.ps1           # Script de sincronización hacia .agents, .claude y .gemini
 └── README.md
 ```
 

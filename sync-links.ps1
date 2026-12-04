@@ -53,4 +53,26 @@ foreach ($targetBase in $TargetDirs) {
     }
 }
 
-Write-Host "`nSincronización completada ($($skillFolders.Count) skills)." -ForegroundColor Green
+Write-Host "`nSincronización de skills completada ($($skillFolders.Count) skills)." -ForegroundColor Green
+
+# Sincronizar instrucciones globales (HardLink: funciona sin permisos de administrador)
+$globalSrc = Join-Path $PSScriptRoot "global\AGENTS.md"
+if (Test-Path $globalSrc) {
+    $globalTargets = @(
+        (Join-Path $env:USERPROFILE ".claude\CLAUDE.md"),
+        (Join-Path $env:USERPROFILE ".gemini\GEMINI.md"),
+        (Join-Path $env:USERPROFILE ".agents\AGENTS.md")
+    )
+    Write-Host "`nSincronizando instrucciones globales:" -ForegroundColor Cyan
+    foreach ($gt in $globalTargets) {
+        $parent = Split-Path $gt -Parent
+        if (-not (Test-Path $parent)) {
+            New-Item -ItemType Directory -Path $parent -Force | Out-Null
+        }
+        if (Test-Path $gt) {
+            Remove-Item -Path $gt -Force
+        }
+        New-Item -ItemType HardLink -Path $gt -Target $globalSrc | Out-Null
+        Write-Host "  [HARDLINK] $gt -> $globalSrc" -ForegroundColor Yellow
+    }
+}
