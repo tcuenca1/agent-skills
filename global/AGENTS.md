@@ -12,7 +12,9 @@ Estas reglas aplican de forma global a todos los proyectos locales en esta máqu
 
 ## Skills personalizadas disponibles
 
-Todas las skills activas viven en `C:\Users\Admin\agent-skills\skills\` y están enlazadas en `.agents\skills` y `.claude\skills`:
+Todas las skills activas viven en `C:\Users\Admin\agent-skills\skills\` y están enlazadas en `.agents\skills`, `.claude\skills` y `.gemini\config\skills`:
+- `capacitacion-proyecto`: capacitación técnica guiada e interactiva para dominar y defender un proyecto.
+- `exposicion-academica`: preparación integral de exposiciones universitarias grupales (informe, PPTX/PDF, guiones y preguntas).
 - `repo-readme-standard`: estándar oficial de README, licencia y metadatos de GitHub.
 - `local-doc-tools`: procesamiento local de PDFs/Office con `C:\Tools`.
 - `revision-academica-10`: auditoría académica iterativa hasta 10/10.

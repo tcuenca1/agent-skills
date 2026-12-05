@@ -7,7 +7,8 @@
 param(
     [string[]]$TargetDirs = @(
         (Join-Path $env:USERPROFILE ".agents\skills"),
-        (Join-Path $env:USERPROFILE ".claude\skills")
+        (Join-Path $env:USERPROFILE ".claude\skills"),
+        (Join-Path $env:USERPROFILE ".gemini\config\skills")
     )
 )
 
