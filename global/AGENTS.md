@@ -8,6 +8,7 @@ Estas reglas aplican de forma global a todos los proyectos locales en esta máqu
 - **Regla estricta de capturas:** Nunca dejes placeholders visibles como *"aquí poner captura"*, *"TODO: agregar imagen"* o enlaces a imágenes inexistentes. Si no hay capturas reales en el repositorio, omite la sección visual limpiamente.
 - **Diagramas:** Evita Mermaid salvo solicitud explícita; prefiere diagramas `.svg` limpios en `docs/assets/` o tablas/listas estructuradas por capas.
 - **Autoría y licencia por defecto:** Licencia **MIT** (`LICENSE` en la raíz) y pie uniforme de autoría para **Terry Cuenca (`@tcuenca1`)**.
+- **Commits limpios:** Escribe mensajes de commit naturales y descriptivos del cambio real (ej. `docs: actualizar README y agregar licencia MIT`). **Nunca** menciones nombres de skills locales, prompts ni herramientas internas de agentes en commits de repositorios.
 
 ## Skills personalizadas disponibles
 

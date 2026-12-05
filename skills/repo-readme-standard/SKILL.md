@@ -51,3 +51,4 @@ Al normalizar un repositorio público, verificar también:
 - **Topics:** 6–10 tags relevantes en minúsculas y kebab-case.
 - **Archivo `LICENSE`:** presente en la raíz (MIT por defecto).
 - **Higiene:** `.gitignore` correcto, sin `.env` ni credenciales reales, sin archivos temporales o internos sueltos.
+- **Mensajes de commit limpios:** usar mensajes convencionales y naturales sobre el cambio real (p. ej. `docs: actualizar README y agregar licencia MIT`), **nunca** mencionar nombres de skills locales, prompts ni herramientas internas de agentes en el historial de Git.
