@@ -23,12 +23,26 @@ Esta skill define el formato consistente para los repositorios públicos de **Te
    - Preferir diagramas vectoriales limpios (`.svg` hechos en Excalidraw, draw.io o SVG propio) guardados en `docs/assets/`.
    - **Evitar diagramas Mermaid** salvo que el usuario los pida explícitamente. Cuando no exista un SVG todavía, explicar la arquitectura con una **lista estructurada por capas** o una **tabla de componentes** clara.
 4. **Badges uniformes:**
-   - Estilo `flat` de Shields.io, colocados en una sola fila inmediatamente debajo del título `# Nombre del Proyecto`.
-   - Máximo 3–5 badges relevantes: **Licencia**, **Stack / Lenguaje principal**, **Runtime / Versión mínima** (y protocolo/estándar si aplica, p. ej. `MCP`, `MCP Apps`).
-5. **Veracidad técnica:**
+   - Estilo `flat` (`?style=flat`) de Shields.io, **siempre clicables** (con enlace), colocados en una sola fila inmediatamente debajo del título `# Nombre del Proyecto`.
+   - El **primer badge** debe ser siempre la licencia en español: `[![Licencia: MIT](https://img.shields.io/badge/Licencia-MIT-blue.svg?style=flat)](./LICENSE)`.
+   - Máximo 3–5 badges relevantes: **Licencia**, **Stack / Lenguaje principal**, **Runtime / Versión mínima** (y protocolo/estándar o npm/CI si aplica).
+5. **Separadores y encabezados uniformes:**
+   - Colocar una línea horizontal `---` **antes de cada sección `##`** para mantener consistencia visual.
+   - Respetar los nombres troncales de sección: `## Características principales`, `## Arquitectura`, `## Puesta en marcha` (con `### Requisitos` y `### Instalación y ejecución`), `## Estructura del proyecto` y `## Licencia y autoría`.
+6. **Veracidad técnica:**
    - Cada comando de instalación, variable de entorno, ruta y versión debe verificarse directamente contra los archivos reales del repositorio (`package.json`, `pyproject.toml`, `flows.json`, etc.).
-6. **Licencia y autoría consistentes:**
-   - Todos los repositorios públicos deben incluir archivo `LICENSE` (por defecto **MIT**) y cerrar el `README.md` con el bloque estándar de licencia y autoría.
+7. **Licencia y autoría consistentes (texto exacto):**
+   - Todos los repositorios públicos deben incluir archivo `LICENSE` (por defecto **MIT**) y cerrar el `README.md` con este bloque exacto:
+     ```markdown
+     ---
+
+     ## Licencia y autoría
+
+     Distribuido bajo licencia **MIT**. Consulta el archivo [LICENSE](./LICENSE) para más detalles.
+
+     Desarrollado por **Terry Cuenca** ([@tcuenca1](https://github.com/tcuenca1)).
+     ```
+   - Si el proyecto tuvo coautores, acreditarlos en la última línea manteniendo el enlace de `@tcuenca1` (ej. `Desarrollado por **Terry Cuenca** ([@tcuenca1](https://github.com/tcuenca1)) y **Juan**.`).
 
 ## Estructura modular estándar
 
