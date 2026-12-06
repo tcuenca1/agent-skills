@@ -1,5 +1,9 @@
 # Agent Skills
 
+[![Licencia: MIT](https://img.shields.io/badge/Licencia-MIT-blue.svg?style=flat)](./LICENSE)
+[![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE.svg?style=flat)](https://learn.microsoft.com/powershell/)
+[![Agent Skills](https://img.shields.io/badge/Skills-8%20activas-6E56CF.svg?style=flat)](./skills)
+
 Repositorio privado y fuente única de verdad para mis **skills personalizadas de agentes de IA** (Antigravity, Claude Code, Codex, etc.).
 
 Todas las carpetas de agentes locales apuntan a `skills/` mediante *directory junctions* generados por `sync-links.ps1`, evitando copias duplicadas o desfasadas al cambiar entre agentes.
@@ -62,3 +66,11 @@ Por defecto enlaza todas las carpetas de `skills/` en:
 ### Flujo recomendado para modificar o crear una skill
 1. **Ajuste rápido a una skill existente:** edita directamente en `skills/<nombre>/SKILL.md` (el cambio se refleja al instante en todos tus agentes) y haz `git commit && git push`.
 2. **Experimentar sobre una base sin romper la activa:** crea una rama o copia la base a `drafts/<nombre>/`; cuando esté lista, muévela a `skills/` y corre `.\sync-links.ps1`.
+
+---
+
+## Licencia y autoría
+
+Distribuido bajo licencia **MIT**. Consulta el archivo [LICENSE](./LICENSE) para más detalles.
+
+Desarrollado por **Terry Cuenca** ([@tcuenca1](https://github.com/tcuenca1)).
