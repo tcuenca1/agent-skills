@@ -2,7 +2,7 @@
 
 [![Licencia: MIT](https://img.shields.io/badge/Licencia-MIT-blue.svg?style=flat)](./LICENSE)
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE.svg?style=flat)](https://learn.microsoft.com/powershell/)
-[![Agent Skills](https://img.shields.io/badge/Skills-8%20activas-6E56CF.svg?style=flat)](./skills)
+[![Agent Skills](https://img.shields.io/badge/Skills-9%20activas-6E56CF.svg?style=flat)](./skills)
 
 Repositorio privado y fuente única de verdad para mis **skills personalizadas de agentes de IA** (Antigravity, Claude Code, Codex, etc.).
 
@@ -14,6 +14,7 @@ Todas las carpetas de agentes locales apuntan a `skills/` mediante *directory ju
 
 | Skill | Carpeta | Qué hace | Extras incluidos |
 | :--- | :--- | :--- | :--- |
+| **Auditoría Multiagente Software** | `skills/auditoria-multiagente-software/` | Audita cualquier proyecto de software (web, API, desktop, móvil, CLI o librería) desplegando subagentes especializados en paralelo (UX/navegador real, Seguridad/API, Desktop, CLI, Arquitectura y Datos), consolidando hallazgos por severidad y corrigiendo los críticos con tests antes de una release. | `references/briefs-roles.md`, `references/plantilla-informe.md` |
 | **Capacitación Proyecto** | `skills/capacitacion-proyecto/` | Capacitación técnica guiada e interactiva sobre un proyecto existente (software con código, teórico/analítico o híbrido) para dominar su arquitectura, flujo, decisiones de diseño y defensa sin memorizar documentación ni leer todo línea por línea. | — |
 | **Exposición Académica** | `skills/exposicion-academica/` | Guía paso a paso para preparar exposiciones universitarias grupales completas: informe interno en PDF (Times New Roman), diapositivas formales en PPTX editable y PDF verificado visualmente, guiones TXT por integrante, guía práctica de demo y banco de preguntas en PDF por integrante. | — |
 | **Local Doc Tools** | `skills/local-doc-tools/` | Automatiza el procesamiento documental local con las herramientas en `C:\Tools` (`py -3.14`): transcripción/análisis de PDFs con imágenes a Markdown sin resumir, conversión Office/PDF a Markdown con censura de privacidad, fusión de PDFs y renombrado inteligente de lotes académicos. | — |
@@ -32,6 +33,7 @@ agent-skills/
 ├── global/
 │   └── AGENTS.md            # Instrucciones globales (enlazadas a CLAUDE.md, GEMINI.md y AGENTS.md)
 ├── skills/                  # Skills activas (se sincronizan con todos los agentes)
+│   ├── auditoria-multiagente-software/
 │   ├── capacitacion-proyecto/
 │   ├── exposicion-academica/
 │   ├── local-doc-tools/
