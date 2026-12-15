@@ -19,6 +19,7 @@ Todas las skills activas viven en `C:\Users\Admin\agent-skills\skills\` y están
 - `repo-readme-standard`: estándar oficial de README, licencia y metadatos de GitHub.
 - `local-doc-tools`: procesamiento local de PDFs/Office con `C:\Tools`.
 - `revision-academica-10`: auditoría académica iterativa hasta 10/10.
+- `revision-pares-cientifica`: revisión por pares científica multiagente (5 revisores, informe sobre 100 puntos con `OT-01..OT-N`, versión `_v` y carta de respuesta).
 - `utmach`: uso del MCP `utmach-mcp` (EVEA Moodle + SIUTMACH).
 - `packet-tracer`: guía operativa del MCP `packet-tracer`.
 - `orchestration`: orquestación de agentes trabajadores con Orca.
