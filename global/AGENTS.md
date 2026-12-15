@@ -16,6 +16,7 @@ Todas las skills activas viven en `C:\Users\Admin\agent-skills\skills\` y están
 - `auditoria-multiagente-software`: auditoría paralela multi-superficie con subagentes especializados (Web, Seguridad/API, Desktop, CLI, Arquitectura y Datos) y corrección con tests.
 - `capacitacion-proyecto`: capacitación técnica guiada e interactiva para dominar y defender un proyecto.
 - `exposicion-academica`: preparación integral de exposiciones universitarias grupales (informe, PPTX/PDF, guiones y preguntas).
+- `produccion-video-informe-grupal`: producción integral de videos grupales e informes técnicos (reparto paralelo, guiones, transcripción, edición sincronizada en numpy, miniaturas, títulos, informes DOCX/PDF y limpieza post-entrega).
 - `repo-readme-standard`: estándar oficial de README, licencia y metadatos de GitHub.
 - `local-doc-tools`: procesamiento local de PDFs/Office con `C:\Tools`.
 - `revision-academica-10`: auditoría académica iterativa hasta 10/10.

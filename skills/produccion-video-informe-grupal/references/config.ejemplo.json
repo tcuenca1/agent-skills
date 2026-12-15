@@ -1,0 +1,76 @@
+{
+  "carpeta_clips": "RUTA/A/LA/CARPETA/CON/LOS/CLIPS",
+  "transcripcion": "transcripcion.json",
+  "salida": "Video_final.mp4",
+  "musica": "musica.mp3",
+  "musica_volumen": [0.40, 0.10],
+
+  "titulo": ["Seguridad y confiabilidad", "del software"],
+  "color_portada": "teal",
+  "color_cierre": "green",
+  "cierre": ["Seguridad y confiabilidad", "no se prueban al final:", "se construyen desde el diseño."],
+  "creditos": "Terry  ·  Juan  ·  German  ·  Neyls",
+  "palabras_propias": ["Cleanroom", "MTTF", "MTTR"],
+
+  "agenda": [
+    {"nombre": "Terry",  "tema": "Seguridad: activos, amenazas y riesgo",      "color": "teal"},
+    {"nombre": "Juan",   "tema": "Seguridad en cada etapa del desarrollo",     "color": "violet"},
+    {"nombre": "German", "tema": "Confiabilidad: MTTF, MTTR y disponibilidad", "color": "amber"},
+    {"nombre": "Neyls",  "tema": "Cleanroom: prevenir en lugar de corregir",   "color": "green"}
+  ],
+
+  "expositores": [
+    {
+      "nombre": "Terry", "archivo": "Terry.mp4", "color": "teal", "icono": "shield",
+      "tema": "Seguridad: activos, amenazas y riesgo",
+      "guion": "¿Un software que funciona es un software seguro? No necesariamente. Seguridad empieza por identificar activos, amenazas y vulnerabilidades. Luego se mide el riesgo: probabilidad por impacto. Así se prioriza qué controlar primero, en vez de proteger todo por igual o, peor, no proteger nada.",
+      "correcciones": [{"de": ["o,", "peor,", "aún"], "a": ["o", "peor", "aún,"]}],
+      "etiquetas": [
+        {"palabra": "activos",          "texto": "Activos",          "slot": 0, "hasta": "mide"},
+        {"palabra": "amenazas",         "texto": "Amenazas",         "slot": 1, "hasta": "mide"},
+        {"palabra": "vulnerabilidades", "texto": "Vulnerabilidades", "slot": 2, "hasta": "mide"},
+        {"palabra": "probabilidad",     "texto": "Probabilidad",     "slot": 0, "hasta": "prioriza"},
+        {"palabra": "impacto",          "texto": "× Impacto",        "slot": 1, "hasta": "prioriza"},
+        {"palabra": "impacto",          "texto": "= RIESGO",         "slot": 2, "hasta": "prioriza", "estilo": "hl", "retraso": 0.5},
+        {"palabra": "prioriza",         "texto": "Priorizar controles", "slot": 0, "estilo": "hl"},
+        {"palabra": "controlar",        "texto": "Controlar primero",   "slot": 1},
+        {"palabra": "proteger",         "texto": "No todo por igual",   "slot": 2, "estilo": "muted"}
+      ]
+    },
+    {
+      "nombre": "German", "archivo": "German.mp4", "color": "amber", "icono": "gauge",
+      "tema": "Confiabilidad: MTTF, MTTR y disponibilidad",
+      "guion": "Ahora, la confiabilidad. Es la capacidad del software de operar sin fallar. Un error humano genera un defecto, y el defecto se manifiesta como fallo. Se mide con MTTF, tiempo hasta el fallo; MTTR, tiempo de reparación; y disponibilidad, que mejora si fallamos menos o nos recuperamos más rápido.",
+      "etiquetas": [
+        {"palabra": "confiabilidad", "texto": "CONFIABILIDAD",    "slot": 0, "hasta": "error", "estilo": "hl"},
+        {"palabra": "capacidad",     "texto": "Operar sin fallar", "slot": 1, "hasta": "error"},
+        {"palabra": "error",         "texto": "Error humano",     "slot": 0, "hasta": "mide", "estilo": "muted"},
+        {"palabra": "defecto",       "texto": "Defecto",          "slot": 1, "hasta": "mide"},
+        {"palabra": "fallo",         "texto": "Fallo",            "slot": 2, "hasta": "mide", "estilo": "hl"},
+        {"palabra": "mttf",          "texto": "MTTF · tiempo hasta el fallo", "slot": 0, "hasta": "mejora"},
+        {"palabra": "mttr",          "texto": "MTTR · tiempo de reparación",  "slot": 1, "hasta": "mejora"},
+        {"palabra": "disponibilidad","texto": "Disponibilidad",   "slot": 2, "hasta": "mejora", "estilo": "hl"},
+        {"palabra": "mejora",        "texto": "Más disponibilidad",     "slot": 0, "estilo": "hl"},
+        {"palabra": "fallamos",      "texto": "Fallar menos",           "slot": 1},
+        {"palabra": "recuperamos",   "texto": "Recuperarse más rápido", "slot": 2}
+      ]
+    },
+    {
+      "nombre": "Neyls", "archivo": "Neyls.mp4", "color": "green", "icono": "spark",
+      "tema": "Cleanroom: prevenir, no corregir",
+      "guion": "Y para fallar menos existe Cleanroom, o Cuarto Limpio: prevenir defectos en lugar de corregirlos. Se especifica con rigor, se desarrolla por incrementos, se verifica la corrección y se prueba con el uso esperado. Seguridad y confiabilidad no se prueban al final: se construyen desde el diseño.",
+      "etiquetas": [
+        {"palabra": "cleanroom",  "texto": "CLEANROOM",     "slot": 0, "hasta": "especifica", "estilo": "hl"},
+        {"palabra": "cuarto",     "texto": "Cuarto Limpio", "slot": 1, "hasta": "especifica"},
+        {"palabra": "prevenir",   "texto": "Prevenir, no corregir", "slot": 2, "hasta": "especifica"},
+        {"palabra": "especifica", "texto": "Especificación rigurosa",       "slot": 0, "hasta": "seguridad"},
+        {"palabra": "desarrolla", "texto": "Desarrollo por incrementos",    "slot": 1, "hasta": "seguridad"},
+        {"palabra": "verifica",   "texto": "Verificación de la corrección", "slot": 2, "hasta": "seguridad"},
+        {"palabra": "prueba",     "texto": "Prueba con uso esperado",       "slot": 3, "hasta": "seguridad"},
+        {"palabra": "seguridad",  "texto": "Seguridad + Confiabilidad",     "slot": 0, "estilo": "hl"},
+        {"palabra": "prueban",    "texto": "No se prueban al final",        "slot": 1, "estilo": "muted"},
+        {"palabra": "construyen", "texto": "Se construyen desde el diseño", "slot": 2, "estilo": "hl"}
+      ]
+    }
+  ]
+}
